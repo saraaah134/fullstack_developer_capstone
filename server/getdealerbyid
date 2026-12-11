@@ -1,0 +1,17 @@
+cURL Command:
+
+curl -i http://127.0.0.1:3030/fetchDealer/15
+
+Output:
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 228
+ETag: W/"e4-90+ZFPMi7ogBtpkWpmiqrpx2vlM"
+Date: Fri, 11 Dec 2026 23:58:52 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"_id":"6b1c8e0abbb27d1dc46ff63b","id":15,"city":"San Antonio","state":"Texas","address":"5057 Pankratz Hill","zip":"78225","lat":"29.3875","long":"-98.5245","short_name":"Tempsoft","full_name":"Tempsoft Car Dealership","__v":0}
