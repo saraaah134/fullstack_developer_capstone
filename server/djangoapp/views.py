@@ -13,6 +13,8 @@ from django.contrib.auth import login, authenticate
 import logging
 import json
 from django.views.decorators.csrf import csrf_exempt
+from django.contrib.auth import logout
+
 # from .populate import initiate
 
 
@@ -59,6 +61,10 @@ def login_user(request):
 # Create a `get_dealer_details` view to render the dealer details
 # def get_dealer_details(request, dealer_id):
 # ...
+@csrf_exempt
+def logout_request(request):
+    logout(request)
+    return JsonResponse({"status": "Logged out"})
 
 # Create a `add_review` view to submit a review
 # def add_review(request):
