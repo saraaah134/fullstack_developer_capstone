@@ -1,0 +1,17 @@
+cURL Command:
+
+curl -i http://127.0.0.1:3030/fetchDealers/Kansas
+
+Output:
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 222
+ETag: W/"de-Z025CO4tp4uu/9c8fxxbzemLIvc"
+Date: Sat, 12 Dec 2026 00:11:32 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+[{"_id":"6b1c9105c18341521019cc19","id":8,"city":"Topeka","state":"Kansas","address":"288 Larry Place","zip":"66642","lat":"39.0429","long":"-95.7697","short_name":"Bytecard","full_name":"Bytecard Car Dealership","__v":0}]
